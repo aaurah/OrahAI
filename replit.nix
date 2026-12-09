@@ -1,5 +1,3 @@
-{pkgs}: {
-  deps = [
-    pkgs.ollama
-  ];
+{ pkgs }: {
+  deps = [ pkgs.git ];
 }
